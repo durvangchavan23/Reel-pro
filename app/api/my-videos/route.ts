@@ -1,8 +1,9 @@
 import { getServerSession } from "next-auth";
 import { NextRequest, NextResponse } from "next/server";
-import { authOptions } from "../../[...nextauth]/option";
-import { Video } from "@/models/video.model";
+import { authOptions } from "../auth/[...nextauth]/option";
 import { connectDB } from "@/lib/db";
+import { Video } from "@/models/video.model";
+
 
 export default async function GET(req: NextRequest) {
   try {
