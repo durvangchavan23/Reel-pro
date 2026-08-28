@@ -49,7 +49,7 @@ const videoSchema = new Schema<IVideo>(
     },
     controls: {
       type: Boolean,
-      deafult: true,
+      default: true,
     },
     transformation: {
       width: { type: Number, default: 1080 },

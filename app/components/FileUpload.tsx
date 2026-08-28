@@ -123,7 +123,7 @@ function FileUpload({ onSuccess, fileType }: FileUploadProps) {
 
   return (
     <>
-      <input type="file" onChange={(e) => handleUpload(e)} />
+      <input type="file" className="border ml-2 px-2 py-1 rounded-lg" onChange={(e) => handleUpload(e)} />
       {error && <p className="text-red-500 text-sm">{error}</p>}
       <br />
       {isUploading && (

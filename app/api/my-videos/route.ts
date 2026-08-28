@@ -5,7 +5,7 @@ import { connectDB } from "@/lib/db";
 import { Video } from "@/models/video.model";
 
 
-export default async function GET(req: NextRequest) {
+export async function GET(req: NextRequest) {
   try {
     const session = await getServerSession(authOptions);
 
